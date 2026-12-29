@@ -1,3 +1,11 @@
+// Fußzeile aller Programmseiten: Impressum und Datenschutz.
+(function () {
+  var f = document.querySelector("footer");
+  if (!f || f.querySelector(".recht")) return;
+  var base = "https://dressler-apps.github.io/";
+  f.insertAdjacentHTML("beforeend", ' <span class="recht">· <a href="' + base + 'impressum/">Impressum</a> · <a href="' + base + 'datenschutz/">Datenschutz</a></span>');
+})();
+
 // Gemeinsame Logik: DE/EN-Umschalter (nur bei <html class="bilingual">), Auswahl wird gemerkt.
 (function () {
   var html = document.documentElement;
