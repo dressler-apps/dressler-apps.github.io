@@ -59,6 +59,7 @@ img.shot{width:100%;border-radius:var(--radius);border:1px solid var(--line);dis
 a.card{color:inherit;text-decoration:none;display:block;transition:transform .12s,border-color .12s}
 a.card:hover{transform:translateY(-2px);border-color:var(--accent)}
 a.card.app-card,.app-card{display:flex;flex-direction:column;gap:8px;border-top:4px solid var(--app,var(--accent))}
+.app-card img.thumb{width:100%;height:auto;aspect-ratio:8/5;object-fit:cover;border-radius:8px;border:1px solid var(--line)}
 .app-card .meta{font-size:13px;color:var(--muted);margin-top:auto;padding-top:4px}
 .tag{display:inline-block;font-size:12px;border:1px solid var(--line);border-radius:999px;padding:1px 9px;color:var(--muted);margin-right:4px}
 
