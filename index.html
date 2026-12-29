@@ -7,8 +7,20 @@
 <meta name="description" content="Kleine Programme und Plugins – Downloads, Anleitungen und Quick Guides.">
 <link rel="stylesheet" href="assets/site.css">
 <script src="assets/site.js" defer></script>
+<style>
+/* Startseite: breite Bildschirme ausnutzen (Unterseiten bleiben bei 1080 px).
+   Kategorien stehen nebeneinander; ihre Breite richtet sich nach der Zahl der Karten (--n). */
+.start .top-in,.start main,.start footer{max-width:2200px;padding-left:max(20px,3vw);padding-right:max(20px,3vw)}
+.start main{display:flex;flex-wrap:wrap;align-content:flex-start;column-gap:36px}
+.start main>*{flex:0 0 100%}
+.start main>section[id]{--n:1;flex:var(--n) 1 min(100%,calc(var(--n) * 316px - 16px));max-width:calc(var(--n) * 440px - 16px)}
+.start main>section[id]:has(.app-card:nth-of-type(2)){--n:2}
+.start main>section[id]:has(.app-card:nth-of-type(3)){--n:3}
+.start main>section[id]:has(.app-card:nth-of-type(4)){--n:4}
+.start .grid{grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr))}
+</style>
 </head>
-<body>
+<body class="start">
 <header class="top"><div class="top-in">
   <a class="brand" href="./"><span class="dot"></span>dressler-apps</a>
 </div></header>
